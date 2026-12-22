@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: 4line
+    runtime: docker
+    plan: free
+    region: virginia
+    healthCheckPath: /
+    autoDeployTrigger: "off"
+    envVars:
+      - key: FourLine__PermitirIdentidadesPrueba
+        value: "true"
+      - key: ConnectionStrings__FourLineDb
+        sync: false
